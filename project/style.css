@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+position: relative;
+    width: 100%;
+    height: 100%;
+    background: url('kurdistan.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+ background: linear-gradient(to bottom, rgba(4, 0, 0, 0.3), rgba(0, 17, 15, 0.5));
+    
+}
+.name{
+    position: absolute;  /*awa agar away nakay natani transofrm u left u awana bkay*/
+    transform: translateY(-200%);  /*awa lo text ba arastay y wata baraw sarawa */
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+   text-shadow: 2px 2px 4px rgb(1, 57, 1), 2px 2px 4px white, 2px 2px 4px black; /*awa lo awya ta shadow bdia text i */
+   
+    
+
+
+
+
+
+   
+}
+p{ 
+    position: absolute;
+    top: 40%;
+    left: 50%;  
+    transform: translate(-50%, -50%);
+    display: flex;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    text-shadow: 2px 2px 4px rgb(1, 23, 1), 2px 2px 4px white, 2px 2px 4px rgb(41, 39, 39);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+button a{
+    
+    position:absolute; 
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    font-size: 1.3rem;
+    font-family: Arial, Helvetica, sans-serif;
+  color:rgba(243, 241, 241, 0.726);
+  border: 2px solid rgba(1, 68, 32, 0.295);
+  border-radius: 22px;
+    padding: 10px;
+    text-decoration: none;
+    background-color:rgba(4, 71, 2, 0.488);
+    transition: 2.3ms;
+    box-shadow: 2px 2px 4px rgb(21, 27, 21), 2px 2px 4px rgb(7, 48, 7), 2px 2px 4px rgb(41, 39, 39);
+    text-shadow: 2px 2px 4px rgba(1, 23, 1, 0.165), 2px 2px 4px rgb(80, 78, 78), 2px 2px 4px rgb(41, 39, 39);
+
+} 
+button a:hover{
+    background-color: rgb(4, 92, 46);
+    text-shadow: 2px 2px 4px rgb(1, 23, 1), 2px 2px 4px rgb(80, 78, 78), 2px 2px 4px rgb(41, 39, 39);
+    transition: 2.3ms;
+}
+
+
+

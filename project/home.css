@@ -1,0 +1,681 @@
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    
+}
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #c1cc9737, #f5e18754);
+}
+
+.explore {
+    color: #fa5f0693;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    font-size: 40px;
+    
+}
+
+.title{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(0, 0, 0, 0.011);
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #333;
+    box-shadow: #3333331d 2px 2px 4px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    
+    
+
+}
+
+
+.button-header a{
+    text-decoration: none;
+    padding: 20px;
+    color: #fa5f0693    ;
+
+    
+}
+.button-header a:hover{
+   color: #333;
+    border-radius: 2px;
+    transition: 0.5s ease;
+    text-decoration: underline;
+}
+.about {
+        text-align: center;  
+}
+.welcome{
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #333;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+.land{
+    color: #fa5f0693;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+
+}
+.of{
+    color: #333;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    font-size: 1.3rem;
+    text-decoration: underline;
+}
+.about-kurdistan{
+    font-size: 1.2rem;
+    color: #333;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+}
+
+
+
+    
+
+.major{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+    margin: 2%;
+
+    
+
+}
+
+.information {
+    display: flex;
+    border: 1px solid rgba(0, 0, 0, 0.011);
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #333;
+    box-shadow: #fa5f0693 2px 2px 4px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+.information:hover{
+    color: #fa5f0693;
+    border-radius: 10px;
+    transition: 0.5s ease;
+    border-color: #333;
+    box-shadow: #333 2px 2px 4px;
+    text-shadow: #fa5f0693 2px 2px 4px;
+    }
+
+.cities{
+
+    text-align: center
+    ;
+
+}
+.destinations{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 5%;
+    color: #fa5f0693;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 1rem;
+     
+}
+
+.discover{  
+    color: #333;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    font-size: 2rem;
+}
+.bold-Cities{
+    color: #fa5f0693;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);    
+
+
+}
+
+.four-city {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;   /*waxti xoy lo awat bakar daina ta hamu item akan haman hieghtyan habi */
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;   /* awa agar naykay natani rsmakn awha la bn yak daney */
+}
+.Hawler, .silemani, .duhok, .halabja {
+    position: relative;
+    flex: 1; 
+    min-width: 250px; /*awa lo awaya ka qyasakay ku darchi wata panyakay*/
+    height: 350px;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 2px 2px 4px #333;
+    flex-direction: column;
+    background-size: cover;
+    background-position: center;
+}
+
+.Hawler {
+    
+     background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(hawler.png);
+    background-size: cover;
+     background-position: center;
+    }   
+
+.silemani { background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(silemani.png); 
+    background-size: cover; 
+
+    background-position: center; 
+}
+.duhok { background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(duhok.png); 
+    background-size: cover; 
+    background-position: center;
+
+}
+.halabja { background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(halabja.png); 
+    background-size: cover; 
+    background-position: center; }
+
+
+.Hawler h3, .silemani h3, .duhok h3, .halabja h3{
+    color: #ff9800;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    font-size: 1rem;
+}
+
+
+.Hawler h2, .silemani h2, .duhok h2, .halabja h2{
+    color: #ffffff;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    font-size: 1.5rem;
+
+}
+
+.Hawler p, .silemani p, .duhok p, .halabja p{
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    font-size: 1rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.Exploring {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: #ff9800;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+.Exploring:hover {
+
+    color: #fff;
+    text-decoration: underline #ff9800;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.garani-hawler{
+    color: #fa5f0693;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    font-size: 2rem;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.Hawler-details {
+background:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),url(hawlerDetail.png);
+background-size: cover;
+background-position: center;
+border-radius: 20px;
+box-shadow: #333 2px 2px 4px;
+margin: 3px;
+padding: 20px;
+min-width: 250px;
+height: 350px;
+
+
+    
+  
+}
+.Hawler-details h3{
+    color: #f2f1f1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.244);
+    font-size: 2rem;
+}
+.Hawler-details span{
+    color: #fa5f0693;
+    font-weight: bold;
+    font-size: 1.8rem;
+}
+
+.Hawler-details p{
+    color: #f2f1f1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.244);
+    font-size: 1.2rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+    padding: 10px;
+
+}
+.Hawler-details h2{
+    color: #fa5f06ce;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.244);
+    font-size: 1.2rem;
+    display: inline-block;  /*lera law rstaya supporti padding nakat loya awam bakar hina labert nachi*/
+    padding: 6px;
+}
+
+.shwenakani-hawler{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;   /* lo awaya ta agar la yak row jeyan nabowa browata away dway xoy*/
+}
+
+
+
+.citadel-hawler,.Sami-Abdulrahman,.Kurdish-Texitle,.Qaysari{
+    flex: 1;
+    min-width: 250px; /*awa lo awaya ka qyasakay ku darchi wata panyakay*/
+    height: 350px;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 2px 2px 4px #333;
+    flex-direction: column;
+    background-size: cover;
+    
+}
+
+.citadel-hawler {
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.158)), url(citadel.avif);
+    background-size: cover;
+    background-position: center;
+}
+.Sami-Abdulrahman {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.158)), url(samiAbdulrahman.png);
+    background-size: cover;
+    background-position: center;
+}
+.Kurdish-Texitle {
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.158   )), url(museum.png);
+    background-size: cover;
+    background-position: center;
+}
+.Qaysari {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.158)), url(qyasare.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.citadel-hawler h2, .Sami-Abdulrahman h2, .Kurdish-Texitle h2, .Qaysari h2{
+    color: #d87306;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.244);
+    font-size: 1.5rem;
+}
+
+.citadel-hawler p, .Sami-Abdulrahman p, .Kurdish-Texitle p, .Qaysari p{
+    color: #f2f1f1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.893);
+    font-size: 1rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+    padding: 10px;
+
+}
+
+.dis-silemani {
+    color: #fa5f0693;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    font-size: 2rem;
+    
+    /* This centers the element itself */
+    margin: 20px auto; 
+    
+    /* This centers the text inside the element */
+    text-align: center; 
+    
+    /* Optional: Ensure it behaves like a block to center */
+    display: block; 
+}
+
+.silemani-details {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(silemaniDetail.png);
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    box-shadow: #333 2px 2px 4px;
+    margin: 3px;
+    padding: 20px;
+    min-width: 250px;
+    height: 350px;
+    flex-direction: column;
+}
+.silemani-details h3{
+    color: #f2f1f1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.244);
+    font-size: 2rem;
+}
+.silemani-details span{
+    color: #fa5f0693;
+    font-weight: bold;
+    font-size: 1.8rem;
+}
+.silemani-details p{
+    color: #f2f1f1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.244);
+    font-size: 1.2rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+    padding: 10px;
+
+}
+.silemani-details h2{
+    color: #fa5f06ce;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.244);
+    font-size: 1.2rem;
+    display: inline-block;
+    padding: 6px;
+}
+
+.shwenakani-silemani{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;   /* awa agar naykay natani rsmakn awha la bn yak daney */
+}
+
+.Goizha-waterfall,.ChaviLand,.Azmar-Mountain,.saholaka{
+    position:relative;
+    flex: 1;
+    min-width: 250px; /*awa lo awaya ka qyasakay ku darchi wata panyakay*/
+    height: 350px;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 2px 2px 4px #333;
+    flex-direction: column;
+    background-size: cover;
+    
+}
+.Goizha-waterfall {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.4)), url(goizha.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.ChaviLand {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.4)), url(chaviLand.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.Azmar-Mountain {
+    background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.4)), url(azmer.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.saholaka {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.4)), url(saholaka.png);
+    background-size: cover;
+    background-position: center;
+}
+.Goizha-waterfall h2, .ChaviLand h2, .Azmar-Mountain h2, .saholaka h2{
+    color: #d87306;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.244);
+    font-size: 1.5rem;
+}
+.Goizha-waterfall p, .ChaviLand p, .Azmar-Mountain p, .saholaka p{
+    color: #f2f1f1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.893);
+    font-size: 1rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+    padding: 10px;
+
+}
+
+
+
+.dis-duhok {
+    color: #fa5f0693;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    font-size: 2rem;
+    
+    /* This centers the element itself */
+    margin: 20px auto; 
+    
+    /* This centers the text inside the element */
+    text-align: center; 
+    
+    /* Optional: Ensure it behaves like a block to center */
+    display: block; 
+}
+.duhok-details {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(duhokDetail.png);
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    box-shadow: #333 2px 2px 4px;
+    margin: 3px;
+    padding: 20px;
+    min-width: 250px;
+    height: 350px;
+    flex-direction: column;
+}
+.duhok-details h3{
+    color: #f2f1f1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.244);
+    font-size: 2rem;
+}
+.duhok-details p{
+    color: #f2f1f1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.244);
+    font-size: 1.2rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+    padding: 10px;
+
+}
+.duhok-details h2{
+    color: #fa5f06ce;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.244);
+    font-size: 1.2rem;
+    display: inline-block;
+    padding: 6px;
+}
+
+.shwenakani-duhok{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;   /* awa agar naykay natani rsmakn awha la bn yak daney */
+}
+
+.Lalish-Temple,.delal-bridge,.Duhok-dam,.Akre{
+    position:relative;
+    flex: 1;  /* hamuy la yak row jey bkatawa wa hamuy la yak space jey bkatawa  */
+    min-width: 250px; /*awa lo awaya ka qyasakay ku darchi wata panyakay*/
+    height: 350px;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 2px 2px 4px #333;
+    flex-direction: column;
+    background-size: cover;
+    
+}
+.Lalish-Temple {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.4)), url(lalish.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.delal-bridge {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.4)), url(delalBridge.png);
+    background-size: cover;
+    background-position: center;
+}
+.Duhok-dam {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.4)), url(duhokDam.png);
+    background-size: cover;
+    background-position: center;
+}
+.Akre {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.4)), url(akre.png);
+    background-size: cover;
+    background-position: center;
+}
+.Lalish-Temple h2, .delal-bridge h2, .Duhok-dam h2, .Akre h2{
+    color: #d87306;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.244);
+    font-size: 1.5rem;
+}
+.Lalish-Temple p, .delal-bridge p, .Duhok-dam p, .Akre p{
+    color: #f2f1f1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.893);
+    font-size: 1rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+    padding: 10px;
+
+}
+
+.dis-halabja {
+    color: #fa5f0693;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    font-size: 2rem;
+    
+    /* This centers the element itself */
+    margin: 20px auto; 
+    
+    /* This centers the text inside the element */
+    text-align: center; 
+    
+    /* Optional: Ensure it behaves like a block to center  la column lasar yak dayney */
+    display: block; 
+}
+.halabja-details {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(halabjaDetail.png);
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    box-shadow: #333 2px 2px 4px;
+    margin: 3px;
+    padding: 20px;
+    min-width: 250px;
+    height: 350px;
+    flex-direction: column;
+}
+.halabja-details h3{
+    color: #f2f1f1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.244);
+    font-size: 2rem;
+}
+.halabja-details p{
+    color: #f2f1f1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.244);
+    font-size: 1.2rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+    padding: 10px;
+
+}
+.halabja-details h2{
+    color: #fa5f06ce;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.244);
+    font-size: 1.2rem;
+    display: inline-block;
+    padding: 6px;
+}
+.shwenakani-halabja{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;   /* awa agar naykay natani rsmakn awha la bn yak daney */
+}
+
+.Memorial-Monument,.Ahmad-Awa-Waterfall,.Hawraman,.Horse-Island{
+    position:relative;
+    flex: 1;
+    min-width: 250px; /*awa lo awaya ka qyasakay ku darchi wata panyakay*/
+    height: 350px;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 2px 2px 4px #333;
+    flex-direction: column;
+    background-size: cover;
+    
+}
+.Memorial-Monument {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.4)), url(monument.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.Hawraman {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.4)), url(hawraman.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.Ahmad-Awa-Waterfall {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.4)), url(ahmadAwa.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.Horse-Island {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.4)), url(horseIsland.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.Memorial-Monument h2, .Ahmad-Awa-Waterfall h2, .Hawraman h2, .Horse-Island h2{
+    color: #d87306;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.244);
+    font-size: 1.5rem;
+}
+
+.Memorial-Monument p, .Ahmad-Awa-Waterfall p, .Hawraman p, .Horse-Island p{
+    color: #f2f1f1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.893);
+    font-size: 1rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+    padding: 10px;
+
+}
+
+.Contact {
+    text-align: center;
+    padding: 20px;
+    background-color: #f5e18754;
+    border-radius: 10px;
+    box-shadow: #3333331d 2px 2px 4px;
+    margin: 20px;
+}
+
+
+
+
+
+
+
+
